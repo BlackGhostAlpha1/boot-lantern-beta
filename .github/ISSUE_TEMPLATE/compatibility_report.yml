@@ -1,0 +1,55 @@
+name: Compatibility report
+description: Describe an authorized Windows recovery environment, observations, or a planning question.
+title: "[Compatibility]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        There is no public Boot Lantern bootable build to test. Report read-only observations from authorized environments or mark the report as planning only. An environment observation does not certify Boot Lantern compatibility. Do not change disks, boot configuration, or security settings for intake. Keep private data and recovery keys out of this public issue. For vulnerabilities see [SECURITY.md](https://github.com/BlackGhostAlpha1/boot-lantern-beta/blob/main/SECURITY.md).
+  - type: dropdown
+    id: environment_type
+    attributes:
+      label: Environment type
+      options:
+        - Planning only
+        - Virtual machine
+        - Physical machine
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows or recovery environment
+      description: Windows build or WinRE / WinPE version and architecture, if known. Write "unknown" if not observed.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Relevant hardware and firmware
+      description: Optional. Model family, virtual platform, storage or network controller, UEFI or legacy mode, and Secure Boot state as observed. No serial numbers or unique device IDs.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Observation status
+      options:
+        - Not tested or planning only
+        - Observed in the existing recovery environment
+        - Blocked before observation
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: What did you expect and what did you observe?
+      description: Separate observed facts from assumptions. State what was not tested. Include a sanitized error if relevant.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I used an authorized environment or marked this planning only, and did not include private material.
+          required: true
