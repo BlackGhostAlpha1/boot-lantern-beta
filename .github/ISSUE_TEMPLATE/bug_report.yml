@@ -1,0 +1,57 @@
+name: Bug or documentation report
+description: Report a broken link, documentation error, or observable issue in approved public material.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Boot Lantern is in documentation and tester intake. Do not flash this repository or run unapproved builds. Public issues must not contain credentials, recovery keys, disk images, serial numbers, private logs, or security vulnerability details. See [SECURITY.md](https://github.com/BlackGhostAlpha1/boot-lantern-beta/blob/main/SECURITY.md) for security reporting.
+  - type: dropdown
+    id: category
+    attributes:
+      label: What are you reporting?
+      options:
+        - Broken link or missing file
+        - Incorrect or unclear documentation
+        - Issue with an approved public build, when one exists
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Affected page, commit, or approved release
+      description: For the current intake phase, paste a public docs URL or write "documentation only; no build".
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to observe the issue
+      description: Describe the shortest read-only steps. Do not reproduce destructive or security-sensitive behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Include a brief sanitized error or example if it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Relevant environment and sanitized evidence
+      description: Optional. Include only details needed to understand the issue and remove private data and identifiers.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and removed private or security-sensitive material.
+          required: true
