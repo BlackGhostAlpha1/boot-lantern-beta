@@ -2,6 +2,10 @@
 
 Thanks for helping improve Boot Lantern. This beta is staged: **documentation and compatibility reporting first**, verified executable releases later.
 
+## Join the Early Tester Program
+
+[Join the Early Tester Program](https://tally.so/r/2jrAXD) to register interest, identify outdated or unclear documentation, and suggest improvements based on public material or authorized read-only observations. No public executable beta is available yet. The form is optional and separate from GitHub Issues; never include private logs, credentials, device serial numbers, or recovery keys.
+
 ## Before testing
 
 Use a computer or virtual machine you own or are explicitly authorized to administer. Keep reliable backups, preserve recovery keys, and use expendable test storage. Do not put a machine with irreplaceable data at risk. Do not disable security protections simply to force a test to pass.
